@@ -26,16 +26,20 @@ goes wrong
 
 Once you installed all the dependencies, clone the repo:
 
+```bash
 git clone https://github.com/shepardfreemandev/confused-larp-rice.git
 cd confused-larp-rice
+```
 
 Now you'll need to move some folders to your .config folder:
 
+```bash
 cp -r waybar ~/.config/
 cp -r hypr ~/.config/
 cp hyprlauncher/hyprtoolkit.conf ~/.config/hypr/
 cp -r kitty ~/.config
 cp -r wallpapers ~
+```
 
 Well done, Now you can reload your Hyprland session...
 

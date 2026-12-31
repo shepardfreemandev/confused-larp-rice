@@ -1,5 +1,4 @@
-## Description
-confused-larp-rice
+## confused-larp-rice
 
 Hello everyone,
 

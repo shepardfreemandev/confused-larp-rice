@@ -1,3 +1,6 @@
+## Description
+confused-larp-rice
+
 Hello everyone,
 
 I'm shepardfreeman and this is my main and first ever Hyprland rice.

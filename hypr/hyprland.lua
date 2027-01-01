@@ -369,3 +369,13 @@ hl.window_rule({
     move  = "20 monitor_h-120",
     float = true,
 })
+
+for _, leaf in ipairs({ "workspaces", "workspacesIn", "workspacesOut" }) do
+    hl.animation({
+        leaf = leaf,
+        enabled = true,
+        speed = 5,
+        bezier = "ws_slide",
+        style = "slide",
+    })
+end
